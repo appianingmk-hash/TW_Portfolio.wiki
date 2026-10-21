@@ -2,5 +2,15 @@
 ## How to create a new page
 ### Overview
 #### Short overview
-| coll col2 | col3 |
+
+## How to create a table
+
+| coll| col2 | col3 
+---|---|---|
 | Sample 1 | Sample 2 | Sample 3.... |
+
+
+![image of an octopus in a sweater](https://github.com/appianingmk-hash/TW_Portfolio/blob/6f6cc583a8f5ab05d0f2d2f37344b0dfe15eb214/Screenshot%202026-10-21%20at%2006.37.00.png)
+
+## How to insert a link
+[email me @ acemultimedia28@gmail.com](mailto:acemultimedia28@gmail.com)
