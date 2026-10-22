@@ -25,8 +25,8 @@
 
 ## How to insert a video
 <div align="left"> 
-	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
-		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	<a href="https://www.youtube.com/watch?v=Z2ZaTQX-tq0"> 
+		<img src="https://img.youtube.com/vi/Z2ZaTQX-tq0/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
